@@ -1,2 +1,1 @@
-Getting to know GitHub
-Trying to accomplish a push
+Simple java app that scrolls images at top of computer screen
